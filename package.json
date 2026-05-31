@@ -1,0 +1,15 @@
+{
+  "name": "insurance-decision-record-audit-stream-reference",
+  "version": "0.1.0",
+  "description": "AGPL-3.0 reference implementation of the InsurTech audit-stream. Runs the Coastguard Insurance × VendorI ClaimsTriage v3.x canonical trajectory end-to-end. 2 invariants: human-adjudicator-required SCOPED to adverse-action-capable kinds WITH specific adverse recommendations (decline/rate-up/approve-with-conditions) + NAIC Model Bulletin AI bias-monitoring frequency wall-clock check.",
+  "type": "module",
+  "main": "src/cli.mjs",
+  "scripts": {
+    "test": "node --test test/*.test.mjs",
+    "start": "node src/cli.mjs"
+  },
+  "license": "AGPL-3.0-only",
+  "homepage": "https://github.com/mizcausevic-dev/insurance-decision-record-audit-stream-reference",
+  "repository": { "type": "git", "url": "git+https://github.com/mizcausevic-dev/insurance-decision-record-audit-stream-reference.git" },
+  "keywords": ["insurtech", "audit-stream", "reference-implementation", "naic-model-bulletin", "unfair-discrimination", "claims-triage", "kinetic-gain-protocol-suite"]
+}
